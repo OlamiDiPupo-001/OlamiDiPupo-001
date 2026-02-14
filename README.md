@@ -1,5 +1,5 @@
 # Hi there! I'm Azeez Oladipupo Akinlade 👋
-Welcome to my GitHub profile! I'm an **Automation and Robotics Engineering student** passionate about designing intelligent systems and solving complex problems through technology. I'm constantly learning and pushing the boundaries of what's possible in the fields of **automation**, **robotics**, **software engineering**, and **AI**.
+Welcome to my GitHub profile! I'm an **Automation Engineer** passionate about designing intelligent systems and solving complex problems through technology. I'm constantly learning and pushing the boundaries of what's possible in the fields of **automation**, **robotics**, **software engineering**, and **AI**.
 ## 🚀 About Me
 Currently pursuing a degree in **Automation and Robotics Engineering** at Poznan University of Technology.
 I'm passionate about:
