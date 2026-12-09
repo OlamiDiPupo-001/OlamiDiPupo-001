@@ -31,42 +31,21 @@ pipeline across three browsers.
 
 ## What's in the toolbox 📚
 
-**Test automation:**
-- **Python**, **Pytest**, **Playwright**, **HTTPX**, **Tenacity**
-- **FastAPI**, **SQLAlchemy**
-- **Docker**, **GitHub Actions**, **k6**
+### 🧪 Test automation
+- **Languages and frameworks:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+- **API and backend:** ![HTTPX](https://img.shields.io/badge/HTTPX-0A9EDC?style=flat-square) ![Tenacity](https://img.shields.io/badge/Tenacity-555555?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+- **CI and load testing:** ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 
-**IT operations and infrastructure (NexusOps):**
-- **pfSense**, **WireGuard**, **SNMPv3**, **Wireshark**,
-  **Linux (Ubuntu Server)**, **VirtualBox**, **Windows Server**,
-  **Active Directory**, **Group Policy**, **GLPI**, **Zabbix**,
-  **Wazuh**, **Terraform**, **PowerShell**
+### 🛠️ IT operations and infrastructure (NexusOps)
+- **Network and security:** ![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white) ![SNMPv3](https://img.shields.io/badge/SNMPv3-555555?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-00A7E5?style=flat-square)
+- **Systems and identity:** ![Linux](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white) ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square) ![Group Policy](https://img.shields.io/badge/Group_Policy-555555?style=flat-square) ![VirtualBox](https://img.shields.io/badge/VirtualBox-21416B?style=flat-square&logo=virtualbox&logoColor=white)
+- **ITSM, monitoring and automation:** ![GLPI](https://img.shields.io/badge/GLPI-FEC95C?style=flat-square&logoColor=black) ![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat-square&logo=zabbix&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 
-**From Automatic Control & Robotics:**
-- **C/C++**, **MATLAB**, **embedded systems**, **PLC**
-  **RobotStudio**, **ROS 2**, **Autodesk Fusion 360**,
-  **KiCAD**, **Gazebo**
+### 🤖 From Automatic Control and Robotics
+- **Programming and simulation:** ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square) ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-FF6F00?style=flat-square)
+- **Industrial and embedded:** ![PLC](https://img.shields.io/badge/PLC-555555?style=flat-square) ![RobotStudio](https://img.shields.io/badge/RobotStudio-FF0000?style=flat-square) ![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-555555?style=flat-square)
+- **Design:** ![Fusion 360](https://img.shields.io/badge/Autodesk_Fusion_360-FF6B00?style=flat-square) ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
 
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://en.cppreference.com/w/cpp" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="MATLAB" width="40" height="40"/>
-  </a>
-  <a href="https://www.st.com/en/development-tools/stm32cubeide.html" target="_blank" rel="noreferrer">
-    <img src="https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/com.st.STM32CubeIDE.png" alt="STM32CubeIDE" width="40" height="40"/>
-  </a>
-</p>
 
 ## Stats 📊
 
